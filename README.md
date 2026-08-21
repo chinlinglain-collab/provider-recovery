@@ -76,7 +76,7 @@ node --check .\extensions\provider-recovery.js
 
 - Version / 版本 / バージョン: `0.1.1`
 - ZIP: `provider-recovery-0.1.1.zip`
-- SHA-256: 见 GitHub `v0.1.1` Release 说明。
+- SHA-256: `158030C8D164E64CD5623BB07726DB922E03D62EB39B8D55EA640234B01A9EAA`
 
 ## License / 许可证 / ライセンス
 
