@@ -1,0 +1,31 @@
+{
+  "manifestVersion": 1,
+  "id": "provider-recovery",
+  "name": "Provider Recovery",
+  "version": "0.1.1",
+  "description": "中转 API 失败时自动恢复对话 / Automatically recover interrupted model turns / 中継 API 障害時に会話を自動復旧",
+  "minAppVersion": "0.447.0",
+  "trust": "full-access",
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "configuration": {
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "title": "启用自动重试 / Enable automatic retry / 自動再試行を有効にする",
+          "description": "模型请求失败后自动继续当前对话 / Automatically continue the current turn after a model request fails / モデルリクエスト失敗後に現在の会話を自動継続します",
+          "default": true,
+          "scope": "global"
+        },
+        "mode": {
+          "type": "string",
+          "title": "重试模式 / Retry mode / 再試行モード",
+          "description": "有限模式最多重试 3 次；无限模式每 2 秒持续重试 / Limited mode retries up to 3 times; infinite mode retries every 2 seconds / 有限モードは最大3回、無限モードは2秒ごとに継続します",
+          "enum": ["limited", "infinite"],
+          "default": "limited",
+          "scope": "global"
+        }
+      }
+    }
+  }
+}
