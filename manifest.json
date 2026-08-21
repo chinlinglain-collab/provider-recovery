@@ -1,9 +1,9 @@
 {
   "manifestVersion": 1,
   "id": "provider-recovery",
-  "name": "Provider Recovery",
+  "name": "Hanako API 稳定性增强插件",
   "version": "0.1.1",
-  "description": "中转 API 失败时自动恢复对话 / Automatically recover interrupted model turns / 中継 API 障害時に会話を自動復旧",
+  "description": "Hanako API 稳定性增强插件：中转 API 失败时自动恢复对话 / Automatically recover interrupted conversations after transient model-provider failures / 一時的な中継 API 障害後に会話を自動復旧",
   "minAppVersion": "0.447.0",
   "trust": "full-access",
   "activationEvents": ["onStartup"],

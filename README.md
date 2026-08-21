@@ -1,10 +1,13 @@
-# Provider Recovery
+# Hanako API 稳定性增强插件
 
 > HanaAgent 社区插件：当模型中转 API 因临时服务故障中断当前对话时，自动等待并续接。
 >
 > HanaAgent community plugin that automatically continues an interrupted conversation after transient model-provider failures.
 >
 > モデル中継 API の一時的な障害で中断した会話を、自動的に待機して継続する HanaAgent プラグインです。
+
+- Hana 插件 ID / Plugin ID / プラグイン ID: `provider-recovery`
+- 当前版本 / Current version / 現在のバージョン: `0.1.1`
 
 ## Features / 功能 / 機能
 
@@ -37,7 +40,7 @@
 3. 将 ZIP 拖入安装区，或使用文件选择器选择 ZIP。
 4. 打开“允许全权插件”。
 5. 在插件配置中打开总开关，并选择有限或无限模式。
-6. 在插件诊断中确认版本为 `0.1.1`，状态为 `loaded` / `activated`。
+6. 在插件诊断中确认显示名称为 `Hanako API 稳定性增强插件`，版本为 `0.1.1`，状态为 `loaded` / `activated`。
 
 ### From source / 使用源码 / ソースから
 
@@ -73,7 +76,7 @@ node --check .\extensions\provider-recovery.js
 
 - Version / 版本 / バージョン: `0.1.1`
 - ZIP: `provider-recovery-0.1.1.zip`
-- SHA-256 is listed in the GitHub Release notes and the publication message.
+- SHA-256: 见 GitHub `v0.1.1` Release 说明。
 
 ## License / 许可证 / ライセンス
 

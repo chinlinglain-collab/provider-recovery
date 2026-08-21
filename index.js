@@ -1,3 +1,6 @@
+const NAME = "Hanako API 稳定性增强插件";
+const VERSION = "0.1.1";
+
 const RETRYABLE = /overloaded|rate.?limit|too many requests|429|402|payment required|insufficient.?balance|insufficient_quota|500|502|503|504|529|service.?unavailable|server.?error|internal.?error|network.?error|connection.?error|connection.?refused|connection.?lost|other side closed|fetch failed|upstream.?connect|reset before headers|socket hang up|timed? out|timeout|terminated|websocket.?closed|websocket.?error|ended without|stream ended before message_stop|http2 request did not get a response|you can retry your request|try your request again|please retry your request/i;
 const RETRYABLE_422 = /422.*(overload|capacity|temporarily unavailable|try again|retry)|(?:overload|capacity|temporarily unavailable|try again|retry).*(?:422|unprocessable)/i;
 const NEVER_RETRY = /invalid|bad request|400|unauthorized|forbidden|401|403|not found|model.*(not found|does not exist)|unknown model|invalid.*(parameter|request|tool|argument)|validation|context window|context overflow|aborted|cancelled|canceled/i;
@@ -33,7 +36,7 @@ function errorText(event) {
 function log(ctx, level, message, details = {}) {
   const fn = ctx.log?.[level] || ctx.log?.info;
   const suffix = Object.keys(details).length ? ` ${JSON.stringify(details)}` : "";
-  fn?.(`[provider-recovery 0.1.1] ${message}${suffix}`);
+  fn?.(`[${NAME} ${VERSION}] ${message}${suffix}`);
 }
 
 export default class ProviderRecoveryPlugin {

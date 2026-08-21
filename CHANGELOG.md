@@ -2,6 +2,8 @@
 
 ## 0.1.1 - 2026-08-20
 
+- 产品名称改为：Hanako API 稳定性增强插件。
+- 保持插件 ID `provider-recovery` 和版本号 `0.1.1` 不变，避免已有配置丢失。
 - 修复 Hana 当前 EventBus 错误正文读取，兼容 `event.message`、`event.error.message` 等字段。
 - 修复可重试错误处理中的状态读取问题，确保 402、502、529 等错误可以进入 `session:send` 续接流程。
 - 增加版本化诊断日志，便于确认安装的实际版本。
